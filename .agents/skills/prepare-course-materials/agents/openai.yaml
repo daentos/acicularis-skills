@@ -1,0 +1,14 @@
+interface:
+  display_name: Материалы курса из субтитров
+  short_description: Подробный конспект, главы и материалы видеокурса
+  default_prompt: Используй $prepare-course-materials для подготовки полного комплекта
+    материалов по приложенным субтитрам в Markdown и PDF.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
